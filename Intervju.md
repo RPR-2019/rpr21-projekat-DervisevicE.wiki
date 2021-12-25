@@ -9,5 +9,5 @@ Aplikacija će imati prijateljski nastojen korisnički interfejs, znatno lagan z
 
 Naziv aplikacije još uvijek nije osmišljen.
 
-###Napomena:
+Napomena:
 Aplikacija treba da ima Log in ekran sa unosom username-a i passworda.
