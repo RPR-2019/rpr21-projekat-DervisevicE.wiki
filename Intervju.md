@@ -8,3 +8,6 @@ Aplikaciju će koristiti administrator, kupci i dostavljači. Za posjetioca će 
 Aplikacija će imati prijateljski nastojen korisnički interfejs, znatno lagan za koristiti. Aplikacija će biti dostupna na bosanskom i engleskom jeziku.
 
 Naziv aplikacije još uvijek nije osmišljen.
+
+###Napomena:
+Aplikacija treba da ima Log in ekran sa unosom username-a i passworda.
